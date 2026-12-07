@@ -65,7 +65,7 @@
         <line x1="-33" y1="-19" x2="33" y2="19" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
         <line x1="33" y1="-19" x2="-33" y2="19" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1"/>
       </g>
-      <text x="0" y="52" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#64748b">OPEN REPO &#8599;</text>
+      <text x="0" y="52" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#64748b">OPEN LIVE &#8599;</text>
     </g>
   </g>
 </svg>

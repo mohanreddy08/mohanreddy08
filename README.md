@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mohanreddy08/Portfolio">
+  <a href="https://portfolio-mohanreddy08.vercel.app">
     <img src="./assets/build-spotlight.svg" width="100%" alt="3D Interactive Developer Portfolio" />
   </a>
 </p>
