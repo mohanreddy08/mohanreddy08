@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 235" width="610" height="235" role="img" aria-label="Architectural Spec Sheet">
+  <defs>
+    <linearGradient id="specBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <clipPath id="specClip">
+      <rect x="0" y="0" width="610" height="235" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#specClip)">
+    <rect width="610" height="235" rx="16" fill="#0b1120"/>
+    <rect x="0.75" y="0.75" width="608.5" height="233.5" rx="16" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+    <!-- Header -->
+    <text x="26" y="34" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#38bdf8">ARCHITECTURE // PROFILE SPEC</text>
+    <rect x="506" y="21" width="78" height="20" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+    <text x="545" y="34.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600" fill="#10b981">VERIFIED</text>
+    <line x1="26" y1="49" x2="584" y2="49" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Vertical Accent Guide -->
+    <rect x="26" y="65" width="3" height="148" rx="1.5" fill="url(#specBar)"/>
+
+    <!-- Spec Rows -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+      <text x="42" y="79" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#818cf8">CORE STACK</text>
+      <text x="152" y="79" font-size="13.5" fill="#e2e8f0">Java, Spring Boot, Hibernate ORM, Angular 18 &amp; SQL</text>
+
+      <line x1="42" y1="95" x2="584" y2="95" stroke="#1e293b" stroke-opacity="0.65" stroke-width="1"/>
+
+      <text x="42" y="117" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#38bdf8">AI &amp; VISION</text>
+      <text x="152" y="117" font-size="13.5" fill="#e2e8f0">Medical imaging DL pipelines (EfficientNet-B3, ConvNeXt)</text>
+
+      <line x1="42" y1="133" x2="584" y2="133" stroke="#1e293b" stroke-opacity="0.65" stroke-width="1"/>
+
+      <text x="42" y="155" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#10b981">TRAINING</text>
+      <text x="152" y="155" font-size="13.5" fill="#e2e8f0">Cognizant Digital Nurture 5.0  &#183;  Java FSD &amp; Cloud</text>
+
+      <line x1="42" y1="171" x2="584" y2="171" stroke="#1e293b" stroke-opacity="0.65" stroke-width="1"/>
+
+      <text x="42" y="193" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#f59e0b">BUILDING</text>
+      <text x="152" y="193" font-size="13.5" fill="#e2e8f0">3D WebGL experiences, agentic workflows &amp; REST APIs</text>
+    </g>
+  </g>
+</svg>

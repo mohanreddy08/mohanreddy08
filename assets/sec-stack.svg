@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 44" width="1000" height="44" role="img" aria-label="Technology Matrix">
+  <defs>
+    <linearGradient id="secLine2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="7" width="224" height="30" rx="15" fill="#0b1120" stroke="#334155" stroke-width="1"/>
+  <circle cx="18" cy="22" r="4" fill="#10b981"/>
+  <text x="32" y="26" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#f8fafc">TECHNOLOGY MATRIX</text>
+  <line x1="238" y1="22" x2="1000" y2="22" stroke="url(#secLine2)" stroke-width="1.5"/>
+</svg>

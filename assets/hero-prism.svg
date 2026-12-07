@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Mohan Reddy Devireddy - Full-Stack Java Architect and Deep Learning Researcher">
+  <defs>
+    <linearGradient id="obsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14"/>
+      <stop offset="50%" stop-color="#0d1322"/>
+      <stop offset="100%" stop-color="#09101d"/>
+    </linearGradient>
+    <linearGradient id="auroraLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <radialGradient id="auroraIndigo" cx="16%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraSky" cx="78%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraMint" cx="55%" cy="95%" r="42%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotMatrix" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#94a3b8" fill-opacity="0.12"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="1000" height="300" rx="18"/>
+    </clipPath>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1000" height="300" rx="18" fill="url(#obsBg)"/>
+    <rect width="1000" height="300" fill="url(#dotMatrix)"/>
+    <rect width="1000" height="300" fill="url(#auroraIndigo)"/>
+    <rect width="1000" height="300" fill="url(#auroraSky)"/>
+    <rect width="1000" height="300" fill="url(#auroraMint)"/>
+
+    <!-- Specular Top Glass Edge -->
+    <rect x="0" y="0" width="1000" height="2.5" fill="url(#auroraLine)" opacity="0.9"/>
+    <rect x="0.75" y="0.75" width="998.5" height="298.5" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+    <!-- Left Content Block -->
+    <g transform="translate(52, 48)">
+      <!-- Glass Credential Pill -->
+      <rect x="0" y="0" width="320" height="28" rx="14" fill="#111827" fill-opacity="0.88" stroke="#334155" stroke-width="1"/>
+      <circle cx="17" cy="14" r="4" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="31" y="18" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#cbd5e1">B.TECH CSE '27  &#8226;  CGPA 8.77  &#8226;  LBRCE</text>
+
+      <!-- Display Name -->
+      <text x="0" y="80" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.4" fill="url(#nameGrad)">Mohan Reddy Devireddy</text>
+
+      <!-- Role Headline -->
+      <text x="0" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#38bdf8">Full-Stack Java Architect  &amp;  Deep Learning Researcher</text>
+
+      <!-- Clean Hairline -->
+      <rect x="0" y="134" width="110" height="3" rx="1.5" fill="url(#auroraLine)"/>
+
+      <!-- Bio Lead -->
+      <text x="0" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">Engineering clean, resilient systems from Spring Boot APIs &amp; Angular UIs</text>
+      <text x="0" y="188" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#94a3b8">to medical imaging AI pipelines and offline-first applications.</text>
+
+      <!-- Location / Status Footer Line -->
+      <text x="0" y="220" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748b">Vijayawada, India  //  Java &#8226; Spring Boot &#8226; Angular &#8226; PyTorch</text>
+    </g>
+
+    <!-- Right Visual: 3D Polyhedral Neural Core (Distinct from radar) -->
+    <g transform="translate(808, 150)">
+      <!-- Frosted Orb Backdrop -->
+      <circle cx="0" cy="0" r="106" fill="#0f172a" fill-opacity="0.45" stroke="#1e293b" stroke-width="1"/>
+      <ellipse cx="0" cy="0" rx="92" ry="34" fill="none" stroke="#6366f1" stroke-opacity="0.35" stroke-width="1.2" transform="rotate(-24)">
+        <animateTransform attributeName="transform" type="rotate" from="-24 0 0" to="336 0 0" dur="22s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="0" cy="0" rx="92" ry="34" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2" transform="rotate(38)">
+        <animateTransform attributeName="transform" type="rotate" from="38 0 0" to="-322 0 0" dur="18s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Rotating Geometric Polyhedron -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+        <!-- Outer Hexagon -->
+        <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" fill="none" stroke="url(#auroraLine)" stroke-width="1.8" stroke-opacity="0.85"/>
+        <!-- Inner Facet Mesh -->
+        <polygon points="0,-68 59,34 -59,34" fill="#6366f1" fill-opacity="0.08" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.55"/>
+        <polygon points="0,68 59,-34 -59,-34" fill="#10b981" fill-opacity="0.06" stroke="#818cf8" stroke-width="1.1" stroke-opacity="0.55"/>
+        <line x1="0" y1="-68" x2="0" y2="68" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+        <line x1="-59" y1="-34" x2="59" y2="34" stroke="#6366f1" stroke-opacity="0.35" stroke-width="1"/>
+        <line x1="59" y1="-34" x2="-59" y2="34" stroke="#10b981" stroke-opacity="0.35" stroke-width="1"/>
+
+        <!-- Vertex Nodes -->
+        <circle cx="0" cy="-68" r="4" fill="#38bdf8" filter="url(#softGlow)"/>
+        <circle cx="59" cy="-34" r="3.5" fill="#818cf8"/>
+        <circle cx="59" cy="34" r="4" fill="#10b981" filter="url(#softGlow)"/>
+        <circle cx="0" cy="68" r="3.5" fill="#38bdf8"/>
+        <circle cx="-59" cy="34" r="3.5" fill="#818cf8"/>
+        <circle cx="-59" cy="-34" r="4" fill="#6366f1" filter="url(#softGlow)"/>
+      </g>
+
+      <!-- Center Glass Core -->
+      <circle cx="0" cy="0" r="24" fill="#080c14" fill-opacity="0.92" stroke="url(#auroraLine)" stroke-width="1.8"/>
+      <text x="0" y="6" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1.2" fill="#f8fafc">MR</text>
+    </g>
+  </g>
+</svg>

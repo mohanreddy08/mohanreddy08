@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 76" width="1000" height="76" role="img" aria-label="Footer Aurora Wave">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1000" height="76" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1000" height="76" rx="14" fill="#080c14"/>
+    <path d="M0,48 C180,22 340,68 520,44 C700,20 840,64 1000,40 L1000,76 L0,76 Z" fill="url(#waveGrad)">
+      <animate attributeName="d"
+        values="M0,48 C180,22 340,68 520,44 C700,20 840,64 1000,40 L1000,76 L0,76 Z;
+                M0,40 C180,66 340,22 520,48 C700,68 840,24 1000,46 L1000,76 L0,76 Z;
+                M0,48 C180,22 340,68 520,44 C700,20 840,64 1000,40 L1000,76 L0,76 Z"
+        dur="7s" repeatCount="indefinite"/>
+    </path>
+    <rect x="0.75" y="0.75" width="998.5" height="74.5" rx="14" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="500" y="34" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2" fill="#cbd5e1">ALWAYS BUILDING  &#8226;  VIJAYAWADA, INDIA  &#8226;  LET'S ENGINEER SOMETHING REMARKABLE</text>
+  </g>
+</svg>
